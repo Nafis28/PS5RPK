@@ -1,88 +1,53 @@
-# Momiji
+<p align="center">
+  <img width="640" alt="PS5RPK • PS5 Remote Play Kishi." src="android/app/src/main/res/drawable-xhdpi/banner.png">
+</p>
 
-Momiji streams games from your PS5 or PS4 to Android phones, tablets, TV boxes and Samsung DeX. It's free and open source, with no ads or tracking.
+# PS5RPK
 
-## Features
+**PS5 Remote Play Kishi** is an unofficial Android client for playing your PS5 with a Razer Kishi V2 or V3. Start a stream, plug in the controller, and the app looks for it while you play. You can test the buttons and sticks before linking a console.
 
-- **Finds your consoles** on your network and wakes them up from rest mode.
-- **Easy registration**: sign in with Sony in your browser, and Momiji fills in your Account ID. Passkeys work too.
-- **Play away from home**: sign in with Sony in Settings → Play away from home, and your consoles connect through PlayStation Network when they aren't on your network.
-- **One tap**: play a console from shortcuts on the app's icon or the home screen, a Quick Settings tile, a widget, or a row on the Android TV home screen.
-- **Controllers**: DualSense, DualShock 4, Xbox and other gamepads, with rumble. Button mapping, stick dead zone and a test for each controller, and its battery level in the stream menu. On-screen controls are hidden while a controller is connected.
-- **DualSense**: touch haptics on the controller's own actuators over USB, gyro and touchpad, plus adaptive triggers where Android gives access to the controller, and the light bar on Android 12 and later.
-- **Picture**: up to 1080p at 60 fps, H.264 or HEVC, up to 100 Mbps. Quality presets (Smooth, Balanced, Sharp), also for each console and for playing away from home, and an optional debanding filter for smooth gradients.
-- **Super resolution**: an optional upscaler sharpens the stream on screens with more pixels than it, such as a 720p stream on a 1080p phone, or a 4K TV.
-- **Low latency**: hardware decoding in low latency mode, the display's refresh rate matched to the stream, and the phone's low latency Wi-Fi mode. Optional statistics show the bitrate, packet loss, ping and decoding time.
-- **Picture-in-picture**: leaving the app keeps the stream going in a small window.
-- **Dual-screen handhelds** such as the AYN Thor: the second screen becomes the DualSense touchpad while you play, with the PS, Create and Options buttons and the stream menu.
-- **TV boxes**: works with a TV remote or controller, and can start right into Momiji. Press **L1 + R1 + Options + Create** together to open the stream menu with just a controller.
-- **Samsung DeX**: the stream fills the whole screen, and its sound plays on the TV even with a DualSense plugged in by USB.
-- **Languages**: English and Arabic. On Android 13 and later, Momiji's language can be set apart from the device's.
+I started this personal project to play on a Galaxy S21 Ultra. Sometimes the picture arrived before Android detected my USB controller. I wanted to keep the session running while I reconnected the Kishi, and to see exactly which inputs the phone received. That led to the recovery logic, controller report and per-device preset in this fork.
 
-## Getting started
+— Nafis Haider
 
-1. On your console, turn on Remote Play: **Settings → System → Remote Play → Enable Remote Play** on a PS5, or **Settings → Remote Play Connection Settings** on a PS4. To wake the console from rest mode, also turn on **Stay Connected to the Internet** and **Enable Turning On PS5 from Network** in its power saving settings.
-2. Install Momiji from the [releases](https://github.com/yazanj082/momiji/releases).
-3. Open Momiji, tap your console and follow the three registration steps.
+[Install and pair](docs/INSTALL.md) · [Build from source](docs/BUILD.md) · [How it works](docs/ARCHITECTURE.md) · [Release notes](CHANGELOG.md)
 
-If your console isn't found, check that your phone is on the same network, and that no VPN is on.
+## Get playing
 
-### Finding your Account ID without signing in
+1. Open **Releases** on this repository and download the signed `arm64.apk` asset. The 0.3.0 build targets ARM64 Android devices running Android 7.0 or newer. If no binary is published, follow the [build guide](docs/BUILD.md).
+2. Install PS5RPK. Plug the Kishi directly into USB-C. In **Settings → Controllers**, choose the device, apply the **Kishi V2 preset**, then select **Test the controller**.
+3. On PS5, enable **Settings → System → Remote Play → Enable Remote Play**. On the same home network, select the console in PS5RPK and use **Link Device** on PS5 when prompted.
+4. Start the session. Hold **LB + RB + Menu + View** together with the standard mapping to open the stream menu.
 
-[`scripts/psn-account-id.py`](scripts/psn-account-id.py) finds your Account ID from a computer:
+Already using Kishi Remote Ultra? PS5RPK installs alongside it. [Move your console pairing](docs/INSTALL.md#move-an-existing-pairing) before removing the old app.
 
-```bash
-python3 scripts/psn-account-id.py
-```
+## What this fork adds
 
-## Orange Pi 5 Pro image
+| When you need to… | What PS5RPK does |
+| --- | --- |
+| Reconnect a controller | Checks on connection, resume and Android device events. A periodic scan catches missed events and releases stale input. |
+| Fix drift or missing buttons | Offers a 6% radial dead zone preset per device, live axis measurements and a copyable button history. |
+| Reach console controls | Provides PS and touchpad click actions in the session menu. |
+| Tune picture quality | Starts with a 1080p60 H.265 request at 35 Mbps, adjustable sharpening and optional upscaling. |
+| Navigate with a controller | Uses a dark forest backdrop, luminous focus states and a matching gamepad icon. The artwork stays out of the video. |
 
-[`scripts/orangepi5pro`](scripts/orangepi5pro) builds an SD card image that turns an Orange Pi 5 Pro into a PS5 Remote Play box, from Orange Pi's Android 12 TV image, with Momiji preinstalled.
+**Limits** · Stream quality depends on the console, decoder and network. The 120 Hz phone display can show a 60 fps stream. PS5RPK does not generate extra frames. Android must expose the controller as an input device. M1 and M2 may mirror other keys.
 
-## Building
+## Engineering
 
-1. Clone the repository with its submodules:
-   ```bash
-   git clone --recursive https://github.com/yazanj082/momiji.git
-   ```
-2. Open the `android` directory in Android Studio, with the Android NDK and CMake installed.
-3. Build with Gradle, in the `android` directory:
-   - F-Droid version (APK): `./gradlew assembleFdroidRelease`
-   - Google Play version (App Bundle): `./gradlew bundlePlayRelease`
+The Android app uses **Kotlin**, XML layouts, Room and Android input APIs. **JNI** connects the app to the native **Chiaki** streaming engine. **MediaCodec** handles video decoding and **OpenGL ES** runs the image effects. Gradle, CMake and the Android NDK build a standalone ARM64 APK.
 
-Both run on Android 7.0 and newer.
+- [Controller session logic](android/app/src/main/java/app/ps5rpk/client/session/StreamInput.kt)
+- [Controller tools and preferences](android/app/src/main/java/app/ps5rpk/client/settings)
+- [Android native bridge](android/app/src/main/cpp) and [streaming engine](lib)
+- [Automated checks and device test plan](docs/BUILD.md#verification)
 
-## Support
+**Release status** · 0.3.0 is a preview. The desktop checks cover simulated controller changes, axis measurements, shader compilation and package contents. Real PS5, Kishi and phone testing is still needed for this version.
 
-Momiji is free and has no ads. It's made by one developer in Palestine, where PayPal, Stripe and similar services don't work, so donations are only possible in crypto. If you enjoy Momiji, a donation helps keep it going. Thank you!
+## Origins and licence
 
-| Coin | Network | Address | QR code |
-| --- | --- | --- | --- |
-| USDT | TRON (TRC20) | `TE8aCakZvwLApQ6G1NtDsSQ7zLF77TRiih` | <img src="docs/support/usdt-trc20.svg" width="120" alt="QR code of the TRON address"> |
-| USDT | BNB Smart Chain (BEP20) | `0x6d27c717294a2693d752f5440a27CDfC9c966CFb` | <img src="docs/support/usdt-bep20.svg" width="120" alt="QR code of the BNB Smart Chain address"> |
-| Bitcoin | Bitcoin | `bc1q972yfl3l32wsunarcs0c72vm9qx0eyx53s48zd` | <img src="docs/support/bitcoin.svg" width="120" alt="QR code of the Bitcoin address"> |
+PS5RPK is a modified Android fork of [Momiji by Yazan Jarrar](https://github.com/yazanj082/momiji), built on [Chiaki by Florian Märkl](https://github.com/thestr4ng3r/chiaki) and its successors. These projects provide the foundations for console discovery, registration, streaming and Android playback. See the [credits and source history](CREDITS.md) for the pinned base and contributors.
 
-Send each coin only on the network next to it, as coins sent on another network can be lost.
+Distributed under [GNU AGPL v3 with the upstream OpenSSL permission](LICENSES/AGPL-3.0-only-OpenSSL.txt). Third-party components retain their own licences. PS5RPK is independent of Sony Interactive Entertainment and Razer. No official Remote Play app or installer is included.
 
-## Credits
-
-Momiji is built on the work of these projects and all their contributors:
-
-- [Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki) by Florian Märkl
-- [chiaki-ng](https://github.com/streetpea/chiaki-ng) by Street Pea
-- [chiaki-ng-android-extended](https://github.com/SalamiTheMan/chiaki-ng-android-extended) by SalamiTheMan
-- [Snapdragon Game Super Resolution](https://github.com/SnapdragonGameStudios/snapdragon-gsr) by Qualcomm, the upscaler behind super resolution
-
-## Privacy
-
-Momiji doesn't collect any personal data. See the [privacy policy](PRIVACY.md).
-
-## License
-
-Momiji is licensed under the GNU Affero General Public License v3.0, with an exception for OpenSSL. See [COPYING](COPYING) and [LICENSES](LICENSES).
-
-The super resolution shader, [`sgsr1_shader_mobile_edge_direction.frag`](android/app/src/main/assets/sgsr1_shader_mobile_edge_direction.frag), is Qualcomm's Snapdragon Game Super Resolution with small changes, under the [BSD 3-Clause License](LICENSES/BSD-3-Clause.txt).
-
-## Disclaimer
-
-Momiji is not endorsed or certified by Sony Interactive Entertainment LLC. PlayStation, PS4, PS5, DualShock and DualSense are trademarks of Sony Interactive Entertainment LLC.
+[App icon](branding/PS5RPK-Logo.png) · [Forest artwork](branding/PS5RPK-Forest.png) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Publishing a release](docs/RELEASE.md)

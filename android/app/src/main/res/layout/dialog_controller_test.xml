@@ -50,7 +50,7 @@
                     android:text="@string/controller_test_left_stick"
                     android:textAppearance="?attr/textAppearanceLabelLarge" />
 
-                <com.metallic.chiaki.settings.StickView
+                <app.ps5rpk.client.settings.StickView
                     android:id="@+id/leftStickView"
                     android:layout_width="104dp"
                     android:layout_height="104dp"
@@ -84,7 +84,7 @@
                     android:text="@string/controller_test_right_stick"
                     android:textAppearance="?attr/textAppearanceLabelLarge" />
 
-                <com.metallic.chiaki.settings.StickView
+                <app.ps5rpk.client.settings.StickView
                     android:id="@+id/rightStickView"
                     android:layout_width="104dp"
                     android:layout_height="104dp"

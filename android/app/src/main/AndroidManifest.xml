@@ -61,7 +61,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Enabled in the settings to make Chiaki the home screen, so a TV box starts into it -->
+        <!-- Enabled in the settings to make PS5RPK the home screen, so a TV box starts into it -->
         <activity-alias
             android:name=".main.HomeActivity"
             android:targetActivity=".main.MainActivity"

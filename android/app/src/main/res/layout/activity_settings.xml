@@ -7,6 +7,7 @@
 
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbar"
+        android:background="@drawable/forest_panel"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         app:layout_constraintTop_toTopOf="parent"
@@ -19,7 +20,7 @@
             android:layout_height="wrap_content"
             android:text="@string/title_settings"
             android:textAppearance="?attr/textAppearanceTitleLarge"
-            android:textColor="?attr/colorOnSurface" />
+            android:textColor="?attr/colorPrimary" />
     </com.google.android.material.appbar.MaterialToolbar>
 
     <FrameLayout

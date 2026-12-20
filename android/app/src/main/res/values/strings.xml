@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Momiji</string>
+    <string name="app_name" translatable="false">PS5RPK</string>
     <string name="title_settings">Settings</string>
     <string name="alert_message_standby_wakeup">The console is in rest mode. Wake it up and connect as soon as it\'s ready, instead of connecting right away?</string>
     <string name="alert_message_session_create_error">Failed to create Session: %s</string>
@@ -74,26 +74,26 @@
     <string name="regist_running_info">Keep the code on your console\'s screen until this finishes.</string>
     <string name="regist_success_title">Your console is registered</string>
     <string name="regist_success_title_named">%s is registered</string>
-    <string name="regist_success_info">You can now play on it from Momiji whenever it\'s on or in rest mode.</string>
+    <string name="regist_success_info">You can now play on it from PS5RPK whenever it\'s on or in rest mode.</string>
     <string name="regist_failed_title">Registration didn\'t work</string>
     <string name="regist_failed_info">Make sure the code on your console hasn\'t expired and that this device is on the same network as the console. Then try again.</string>
-    <string name="regist_again_failed_info">Make sure the code comes from the profile you want to play as and hasn\'t expired, and that this device is on the same network as the console. Then try again. Until then, Momiji keeps playing as the earlier account.</string>
+    <string name="regist_again_failed_info">Make sure the code comes from the profile you want to play as and hasn\'t expired, and that this device is on the same network as the console. Then try again. Until then, PS5RPK keeps playing as the earlier account.</string>
     <string name="action_start_playing">Start playing</string>
     <string name="action_done">Done</string>
     <string name="action_show_details">Show details</string>
     <string name="action_hide_details">Hide details</string>
     <string name="title_regist">Register a console</string>
-    <string name="regist_subtitle">Link Momiji to your console in three steps.</string>
+    <string name="regist_subtitle">Link PS5RPK to your console in three steps.</string>
     <string name="title_regist_again">Change PSN account</string>
     <string name="regist_again_subtitle">Register %s again with the account you want to play as. On the console, switch to that account\'s profile first: the code in step 3 has to come from it.</string>
     <string name="regist_step_console">Your console</string>
     <string name="regist_step_account">Your PlayStation account</string>
     <string name="regist_step_pin">Link code</string>
-    <string name="regist_account_info">Registration needs your PSN Account ID. Momiji can find it for you:</string>
+    <string name="regist_account_info">Registration needs your PSN Account ID. PS5RPK can find it for you:</string>
     <string name="regist_guide_sign_in">Sign in with your Sony account. Passkeys and saved passwords work as usual.</string>
     <string name="regist_guide_redirect">A page opens that only says “redirect”.</string>
-    <string name="regist_guide_leaf">Tap this leaf button in the browser. Momiji then fills in your Account ID.</string>
-    <string name="psn_sign_in_reminder">After signing in, tap the leaf button on the “redirect” page.</string>
+    <string name="regist_guide_leaf">Tap this PS5RPK button in the browser. PS5RPK then fills in your Account ID.</string>
+    <string name="psn_sign_in_reminder">After signing in, tap the PS5RPK button on the “redirect” page.</string>
     <string name="hint_regist_host">Host</string>
     <string name="regist_broadcast">Broadcast</string>
     <string name="regist_option_ps4_lt_7">PS4 &lt; 7.0</string>
@@ -101,25 +101,22 @@
     <string name="regist_option_ps4_ge_8">PS4 ≥ 8.0</string>
     <string name="regist_option_ps5" translatable="false">PS5</string>
     <string name="action_psn_sign_in">Sign in with Sony</string>
-    <string name="psn_sign_in_info">Momiji only reads your Account ID and keeps nothing else.</string>
+    <string name="psn_sign_in_info">PS5RPK only reads your Account ID and keeps nothing else.</string>
     <string name="title_psn_sign_in">PlayStation Network sign-in</string>
     <string name="psn_sign_in_fetching">Getting your Account ID…</string>
     <string name="psn_sign_in_failed">Couldn\'t get your Account ID</string>
     <string name="psn_sign_in_no_code">Sony didn\'t return a sign-in code.</string>
     <string name="psn_sign_in_done">Account ID filled in</string>
     <string name="action_try_again">Try again</string>
-    <string name="action_psn_sign_in_finish">Finish in Momiji</string>
-    <string name="action_psn_sign_in_in_app">No leaf button? Sign in inside Momiji</string>
-    <string name="internet_play_sign_in_in_app">Sign in inside Momiji</string>
-    <string name="internet_play_sign_in_in_app_summary">If the browser shows no leaf button after signing in</string>
-    <string name="psn_sign_in_not_finished">Sign in first. Then tap the leaf button on the page that says \"redirect\".</string>
+    <string name="action_psn_sign_in_finish">Finish in PS5RPK</string>
+    <string name="psn_sign_in_not_finished">Sign in first. Then tap the PS5RPK button on the page that says \"redirect\".</string>
     <string name="psn_sign_in_signing_in">Signing in…</string>
     <string name="psn_sign_in_failed_internet_play">Couldn\'t sign in</string>
     <string name="action_not_now">Not now</string>
 
     <!-- Shortcuts, the Quick Settings tile and the widget -->
     <string name="shortcut_play_console">Play %s</string>
-    <string name="shortcut_console_removed">This console is no longer registered in Momiji</string>
+    <string name="shortcut_console_removed">This console is no longer registered in PS5RPK</string>
     <string name="shortcut_pin_failed">The home screen didn\'t take the shortcut</string>
     <string name="action_add_to_home_screen">Add to home screen</string>
     <string name="tile_open">Open</string>
@@ -130,7 +127,7 @@
     <string name="widget_play_description">Plays the console you played last</string>
     <string name="widget_play_subtitle">%s · Tap to play</string>
     <string name="widget_play_none">Tap to open</string>
-    <string name="tv_channel_name">Momiji consoles</string>
+    <string name="tv_channel_name">PS5RPK consoles</string>
     <string name="tv_program_description">%s · Select to play</string>
     <string name="connect_host_looking">Looking for %s…</string>
     <string name="connect_host_your_console">your console</string>
@@ -152,7 +149,7 @@
     <string name="internet_play_sign_out_confirm">Sign out of PlayStation Network? Playing away from home needs a new sign-in afterwards.</string>
     <string name="internet_play_about">How it works</string>
     <string name="internet_play_how_title">Away from home</string>
-    <string name="internet_play_how">The consoles of your PSN account show up on the main screen when they aren\'t on the same network as this device. Momiji then connects to them through PlayStation Network, like the official Remote Play app, and wakes them up from rest mode.</string>
+    <string name="internet_play_how">The consoles of your PSN account show up on the main screen when they aren\'t on the same network as this device. PS5RPK then connects to them through PlayStation Network, like the official Remote Play app, and wakes them up from rest mode.</string>
     <string name="internet_play_console_title">On your console</string>
     <string name="internet_play_console">Turn on Remote Play. For rest mode, also turn on \"Stay connected to the internet\" and \"Enable turning on PS5 from network\" in the power saving settings. A PS4 can only be reached if it is the primary PS4 of your account.</string>
     <string name="internet_play_router_title">Your home router</string>
@@ -232,6 +229,10 @@
     <string name="quality_balanced_summary">the usual picture for this device</string>
     <string name="quality_sharp">Sharp</string>
     <string name="quality_sharp_summary">1080p with more data, for a strong network</string>
+    <string name="quality_ultra">Ultra</string>
+    <string name="quality_ultra_summary">1080p at 60 fps · 35 Mbps target on PS5</string>
+    <string name="ultra_detail">Adaptive sharpening</string>
+    <string name="ultra_detail_summary">Adjust edge detail from 0 to 100. Uses the Smooth gradients pass. Reconnect to apply.</string>
     <string name="quality_custom">Custom</string>
     <string name="quality_custom_summary">your own resolution, frame rate and bitrate</string>
     <string name="quality_away_custom_summary">the resolution, frame rate and bitrate set under Quality in Settings</string>
@@ -299,8 +300,6 @@
     <string name="key_dpad_right">D-pad right</string>
     <string name="preferences_rumble_enabled_title">Rumble</string>
     <string name="preferences_rumble_enabled_summary">Vibrate the connected controller (falls back to the phone when no controller is used)</string>
-    <string name="preferences_rumble_device_fallback_title">Rumble on This Device</string>
-    <string name="preferences_rumble_device_fallback_summary">When the controller can\'t vibrate, use this device\'s own motor instead. For handhelds like the Retroid Pocket, whose built-in controller has no motor Android can use</string>
     <string name="preferences_test_rumble_title">Test Controller Vibration</string>
     <string name="preferences_test_rumble_summary">Vibrate connected controllers and show whether this phone supports their vibration</string>
     <string name="test_rumble_no_controllers">No game controller is connected.</string>
@@ -310,11 +309,11 @@
         <item quantity="other">%d vibration motors</item>
     </plurals>
     <string name="test_rumble_unsupported_note">Controllers without vibration motors exposed by Android cannot vibrate in any app on this phone. This depends on the phone\'s system software and the controller\'s firmware.</string>
-    <string name="rumble_controller_cannot_vibrate">The console sent vibration, but this phone does not expose vibration for %1$s. Turn on Rumble on This Device in Settings to use this device\'s own motor.</string>
+    <string name="rumble_controller_cannot_vibrate">The console sent vibration, but this phone does not expose vibration for %1$s</string>
     <string name="preferences_motion_enabled_title">Motion</string>
     <string name="preferences_motion_enabled_summary">Use the controller\'s motion sensors (DualSense, DualShock 4), or else the device\'s, for controller motion</string>
     <string name="preferences_home_screen_title">Start with the Device</string>
-    <string name="preferences_home_screen_summary">Offer Momiji as the home screen, so a TV box starts right into it</string>
+    <string name="preferences_home_screen_summary">Offer PS5RPK as the home screen, so a TV box starts right into it</string>
     <string name="action_android_settings">Android Settings</string>
     <string name="preferences_dualsense_enabled_title">DualSense Features (PS5)</string>
     <string name="preferences_dualsense_enabled_summary">Adaptive triggers, lightbar and haptics, which are played as vibration. Adaptive triggers need a DualSense and access to its HID device</string>
@@ -325,13 +324,6 @@
     <string name="preferences_button_haptic_enabled_title">Touch Haptics</string>
     <string name="preferences_button_haptic_enabled_summary">Use phone vibration motor for short haptic feedback on button touches</string>
     <string name="action_rest_mode">Put in rest mode</string>
-    <string name="feedback_email" translatable="false">momiji.yallav@gmail.com</string>
-    <string name="issues_url" translatable="false">https://github.com/yazanj082/momiji/issues</string>
-    <string name="preferences_about_feedback_title">Send feedback</string>
-    <string name="preferences_about_feedback_summary">Report a problem or suggest an idea by email</string>
-    <string name="feedback_subject">Momiji %s feedback</string>
-    <string name="feedback_body">\n\n\n---\nMomiji %1$s (%2$s)\nDevice: %3$s\nAndroid %4$s (API %5$d)</string>
-    <string name="feedback_no_email_app">Send your feedback by email to %1$s, or open an issue at %2$s. Thank you!</string>
     <string name="rest_mode_running">Putting %s in rest mode…</string>
     <string name="rest_mode_done">%s is going into rest mode</string>
     <string name="rest_mode_failed">Couldn\'t put %s in rest mode. Make sure it\'s on and on the same network as this device.</string>
@@ -355,7 +347,7 @@
     <string name="second_screen_options" translatable="false">Options</string>
     <string name="action_save">Save</string>
     <string name="rename_console_title">Rename console</string>
-    <string name="rename_console_hint">Name in Momiji and its shortcuts</string>
+    <string name="rename_console_hint">Name in PS5RPK and its shortcuts</string>
     <string name="rename_console_reset">Use %s</string>
     <string name="session_logs_empty_info">No Session Logs recorded.</string>
     <string name="registered_hosts_empty_info">No Consoles registered.</string>
@@ -363,19 +355,19 @@
     <string name="display_hosts_empty_discovery_off_info">Search your network to find your console, or add one yourself.</string>
     <string name="display_hosts_empty_discovery_on_info">Searching your network… Your console needs to be on or in rest mode, on the same network.</string>
     <string name="display_hosts_empty_vpn_info">A VPN is on, which can hide consoles on your home network. Turn it off, or allow local network (LAN) connections in the VPN app.</string>
-    <string name="support_info">Momiji is free and open source. If you enjoy it, you can support its development.</string>
+    <string name="support_info">PS5RPK is free and open source. If you enjoy it, you can support its development.</string>
     <string name="support_prompt_title">Thanks for playing</string>
-    <string name="support_prompt_text">You\'ve played over 10 hours with Momiji. It\'s free, has no ads, and is made by one developer.</string>
+    <string name="support_prompt_text">You\'ve played over 10 hours with PS5RPK. It\'s free, has no ads, and is made by one developer.</string>
     <string name="support_prompt_dismiss">Close</string>
-    <string name="action_support">Support Momiji</string>
-    <string name="support_url" translatable="false">https://github.com/yazanj082/momiji#support</string>
+    <string name="action_support">Support PS5RPK</string>
+    <string name="support_url" translatable="false"></string>
     <string name="source_url" translatable="false">https://github.com/yazanj082/momiji</string>
     <string name="preferences_category_title_about">About</string>
     <string name="preferences_about_version">Version %s · Free and open source under the AGPL-3.0 license</string>
-    <string name="preferences_about_source_title">Source code</string>
+    <string name="preferences_about_source_title">Upstream source · Momiji</string>
     <string name="preferences_about_source_summary" translatable="false">github.com/yazanj082/momiji</string>
-    <string name="preferences_about_credits_title">Based on Chiaki</string>
-    <string name="preferences_about_credits_summary">Built on Chiaki by Florian Märkl, chiaki-ng by Street Pea and the Android version by SalamiTheMan, with all their contributors. Momiji is not affiliated with Sony Interactive Entertainment.</string>
+    <string name="preferences_about_credits_title">PS5RPK · Open-source credits</string>
+    <string name="preferences_about_credits_summary">Modified from Momiji by Yazan Jarrar. Built on Chiaki by Florian Märkl, chiaki-ng by Street Pea and the Android version by SalamiTheMan, with all their contributors. PS5RPK is not affiliated with Sony Interactive Entertainment.</string>
 
     <!-- Don't localize these -->
     <string name="preferences_discovery_enabled_key" translatable="false">discovery_enabled</string>
@@ -401,10 +393,10 @@
     <string name="help_title_console_busy">The console is busy</string>
     <string name="help_title_couldnt_connect">Couldn\'t connect</string>
     <string name="help_title_stream_ended">The stream ended</string>
-    <string name="help_unreachable">Momiji couldn\'t reach the console. Check that it is on or in rest mode, on the same network as this device, and that no VPN is on.</string>
+    <string name="help_unreachable">PS5RPK couldn\'t reach the console. Check that it is on or in rest mode, on the same network as this device, and that no VPN is on.</string>
     <string name="help_rp_in_use">Remote Play is in use on the console, from another device or a session that hasn\'t finished closing. End the other session or wait a moment, then reconnect.</string>
     <string name="help_rp_crash">Remote Play stopped working on the console. Restart the console, then reconnect.</string>
-    <string name="help_rp_version">The console\'s Remote Play version isn\'t one Momiji knows. Update the console\'s system software, then reconnect.</string>
+    <string name="help_rp_version">The console\'s Remote Play version isn\'t one PS5RPK knows. Update the console\'s system software, then reconnect.</string>
     <string name="help_refused">The console turned the connection down. Check that Remote Play is on. A console that is just waking up can need a few more seconds.</string>
     <string name="help_not_allowed">Remote Play isn\'t allowed for the account the console was registered with. On the console, turn on Remote Play while signed in to that account, or register again with the account you play on: Change PSN account, in the console\'s menu.</string>
     <string name="help_register_again">The console doesn\'t accept this registration anymore. Register it again: Change PSN account, in the console\'s menu.</string>
@@ -423,4 +415,5 @@
     <string name="help_not_found_remote_play">Turn on Remote Play on the console: on a PS5 in Settings > System > Remote Play, on a PS4 in Settings > Remote Play Connection Settings.</string>
     <string name="help_not_found_ip">Still not found? Add the console by its IP address, which it shows in Settings > Network > Connection Status.</string>
     <string name="help_not_found_away">Away from home? Sign in to PlayStation Network in Settings > Play away from home.</string>
+    <string name="ps5rpk_tagline" translatable="false">PS5 Remote Play\nKishi</string>
 </resources>
