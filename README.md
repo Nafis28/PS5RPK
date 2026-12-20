@@ -2,6 +2,10 @@
   <img width="640" alt="PS5RPK • PS5 Remote Play Kishi." src="android/app/src/main/res/drawable-xhdpi/banner.png">
 </p>
 
+
+Disclaimer: This project is developed solely for educational, research, and learning purposes and is not intended for commercial use.
+
+
 # PS5RPK
 
 **PS5 Remote Play Kishi** is an unofficial Android client for playing your PS5 with a Razer Kishi V2 or V3. Start a stream, plug in the controller, and the app looks for it while you play. You can test the buttons and sticks before linking a console.
@@ -48,6 +52,6 @@ The Android app uses **Kotlin**, XML layouts, Room and Android input APIs. **JNI
 
 PS5RPK is a modified Android fork of [Momiji by Yazan Jarrar](https://github.com/yazanj082/momiji), built on [Chiaki by Florian Märkl](https://github.com/thestr4ng3r/chiaki) and its successors. These projects provide the foundations for console discovery, registration, streaming and Android playback. See the [credits and source history](CREDITS.md) for the pinned base and contributors.
 
-Distributed under [GNU AGPL v3 with the upstream OpenSSL permission](LICENSES/AGPL-3.0-only-OpenSSL.txt). Third-party components retain their own licences. PS5RPK is independent of Sony Interactive Entertainment and Razer. No official Remote Play app or installer is included.
+
 
 [App icon](branding/PS5RPK-Logo.png) · [Forest artwork](branding/PS5RPK-Forest.png) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Publishing a release](docs/RELEASE.md)
