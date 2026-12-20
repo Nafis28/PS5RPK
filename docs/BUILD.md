@@ -63,7 +63,7 @@ python tools/build.py
 | `python tools/build.py` | `app.ps5rpk.client.dev` | `debug/app-fdroid-debug.apk` |
 | `python tools/build.py --release` | `app.ps5rpk.client` | `release/app-fdroid-release-unsigned.apk` |
 
-The developer build uses a local debug key. [Sign a release](RELEASE.md) before installing or distributing the unsigned build. The fdroid flavour builds an APK and does not imply a store listing.
+The developer build uses a local debug key. The release build is unsigned; sign it with your own key before installing or distributing it. The fdroid flavour builds an APK and does not imply a store listing.
 
 For direct Gradle use, run `python tools/prepare.py` in the root, then `cd android` and `bash gradlew --max-workers=4 assembleFdroidRelease` or `.\gradlew.bat --max-workers=4 assembleFdroidRelease`. The ABI filter is set in the project. Avoid injected Android Studio ABI flags that can produce a test-only package.
 

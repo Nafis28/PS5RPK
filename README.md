@@ -54,4 +54,4 @@ PS5RPK is a modified Android fork of [Momiji by Yazan Jarrar](https://github.com
 
 
 
-[App icon](branding/PS5RPK-Logo.png) · [Forest artwork](branding/PS5RPK-Forest.png) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Publishing a release](docs/RELEASE.md)
+[App icon](branding/PS5RPK-Logo.png) · [Forest artwork](branding/PS5RPK-Forest.png) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
