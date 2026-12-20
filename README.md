@@ -53,5 +53,3 @@ The Android app uses **Kotlin**, XML layouts, Room and Android input APIs. **JNI
 PS5RPK is a modified Android fork of [Momiji by Yazan Jarrar](https://github.com/yazanj082/momiji), built on [Chiaki by Florian Märkl](https://github.com/thestr4ng3r/chiaki) and its successors. These projects provide the foundations for console discovery, registration, streaming and Android playback. See the [credits and source history](CREDITS.md) for the pinned base and contributors.
 
 
-
-[App icon](branding/PS5RPK-Logo.png) · [Forest artwork](branding/PS5RPK-Forest.png) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Publishing a release](docs/RELEASE.md)
