@@ -16,12 +16,23 @@ I started this personal project to play on a Galaxy S21 Ultra. Sometimes the pic
 
 [Install and pair](docs/INSTALL.md) · [Build from source](docs/BUILD.md) · [How it works](docs/ARCHITECTURE.md) · [Release notes](CHANGELOG.md)
 
-## Get playing
+## Install on Android
 
-1. Open **Releases** on this repository and download the signed `arm64.apk` asset. The 0.3.0 build targets ARM64 Android devices running Android 7.0 or newer. If no binary is published, follow the [build guide](docs/BUILD.md).
-2. Install PS5RPK. Plug the Kishi directly into USB-C. In **Settings → Controllers**, choose the device, apply the **Kishi V2 preset**, then select **Test the controller**.
-3. On PS5, enable **Settings → System → Remote Play → Enable Remote Play**. On the same home network, select the console in PS5RPK and use **Link Device** on PS5 when prompted.
-4. Start the session. Hold **LB + RB + Menu + View** together with the standard mapping to open the stream menu.
+**[Download PS5RPK 0.3.0 for Android (APK)](https://github.com/Nafis28/PS5RPK/raw/67620a0ec36dfd2765d2a06aba8e87dc59061230/PS5RPK-0.3.0-arm64.apk)** · Preview · ARM64 · Android 7.0 or newer
+
+1. Open the download link on your phone and save `PS5RPK-0.3.0-arm64.apk`. You only need the APK to play.
+2. Open **Files** (or **My Files** on Samsung) → **Downloads** and tap the APK.
+3. If Android asks for permission, tap **Settings**, enable **Allow from this source** for the app opening the APK, then return to the installer.
+4. Tap **Install**. If you enabled the permission above, turn it off again after installation. Open **PS5RPK**.
+
+If Android reports an invalid package, check that the download finished and your device supports `arm64-v8a`. See the [installation guide](docs/INSTALL.md) for more help.
+
+## Connect your Kishi and PS5
+
+1. Plug the Kishi into USB-C. In PS5RPK, open **Settings → Controllers**, select the device and choose **Test the controller**. For a Kishi V2, you can apply the **Kishi V2 preset** first.
+2. Connect your phone and PS5 to the same home network. On PS5, go to **Settings → System → Remote Play** and turn on **Enable Remote Play**.
+3. Select your console in PS5RPK. Follow the account prompts, then choose **Link Device** on the PS5 and enter the displayed code in PS5RPK. Your PSN Online ID (gamer tag) is different from the Account ID.
+4. Select the paired console to play. With the standard mapping, hold **LB + RB + Menu + View** together to open the stream menu.
 
 Already using Kishi Remote Ultra? PS5RPK installs alongside it. [Move your console pairing](docs/INSTALL.md#move-an-existing-pairing) before removing the old app.
 
