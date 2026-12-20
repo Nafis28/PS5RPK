@@ -1,7 +1,7 @@
 
 cmake_minimum_required(VERSION 3.10)
 
-project(chiaki)
+project(PS5RPK)
 
 # Like option(), but the value can also be AUTO
 macro(tri_option name desc default)

@@ -1,0 +1,50 @@
+{
+  "android/app/src/main/cpp/oboe": {
+    "upstream": "https://github.com/google/oboe",
+    "commit": "0ab5b12a5bc3630a3d6c83b20eed2a669ebf7a24",
+    "archive": "oboe.tgz",
+    "sha256": "78a859bf3e871e09c82422e11066068db9498c59310e0be047b577a63e4a9706"
+  },
+  "third-party/curl": {
+    "upstream": "https://github.com/curl/curl",
+    "commit": "b1ef0e1a01c0bb6ee5367bd9c186a603bde3615a",
+    "archive": "curl.tgz",
+    "sha256": "1d2e0e7f1efe2a6faac7a378d44f5b1419c9f5a41b99987807e77f2e514dc158"
+  },
+  "third-party/gf-complete": {
+    "upstream": "https://github.com/streetpea/gf-complete.git",
+    "commit": "fa54a4670a5705c84abf6c24b92b0cd479625478",
+    "archive": "gf-complete.tgz",
+    "sha256": "32937a9e949392b149e4a025901f5104d4a7ec9827887d6f4e1e70d583688f6f"
+  },
+  "third-party/jerasure": {
+    "upstream": "https://github.com/streetpea/jerasure.git",
+    "commit": "505ccb4bc69eee8d7ea40a6089a056b99671134f",
+    "archive": "jerasure.tgz",
+    "sha256": "d9526bf52f338ee78ba6ba733fafc0321719344debd32e0746f437dd56a4fe43"
+  },
+  "third-party/json-c": {
+    "upstream": "https://github.com/json-c/json-c.git",
+    "commit": "2f2ddc1f2dbca56c874e8f9c31b5b963202d80e7",
+    "archive": "json-c.tgz",
+    "sha256": "4f0f9f8ae0220f3332b63c4b15d0a920a3b7f6af02d75929071aa9aabd29c6c6"
+  },
+  "third-party/mbedtls": {
+    "upstream": "https://github.com/Mbed-TLS/mbedtls.git",
+    "commit": "8b3f26a5ac38d4fdccbc5c5366229f3e01dafcc0",
+    "archive": "mbedtls.tgz",
+    "sha256": "f16ba9cdec40b3063854962c870f7ab6b05ff9666f0acb5965ebcb163443e998"
+  },
+  "third-party/miniupnp": {
+    "upstream": "https://github.com/miniupnp/miniupnp.git",
+    "commit": "58837ef586278d18cbebee50be758835ed4be79a",
+    "archive": "miniupnp.tgz",
+    "sha256": "8e96b607ea79c94a68f57ce7652cea1980c9e08e6e582d6d6c42cd68cd8a3813"
+  },
+  "third-party/nanopb": {
+    "upstream": "https://github.com/nanopb/nanopb.git",
+    "commit": "cad3c18ef15a663e30e3e43e3a752b66378adec1",
+    "archive": "nanopb.tgz",
+    "sha256": "10e5f014e91a540959cdb82ce486a25fb9a369cabefae128d9bda4ccb3598e30"
+  }
+}

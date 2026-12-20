@@ -24,7 +24,7 @@
         android:title="@string/action_settings"
         app:showAsAction="ifRoom" />
 
-    <!-- Shown on TV boxes and when Momiji is the home screen, to get to Wi-Fi, Bluetooth etc. -->
+    <!-- Shown on TV boxes and when PS5RPK is the home screen, to get to Wi-Fi, Bluetooth etc. -->
     <item
         android:id="@+id/action_android_settings"
         android:title="@string/action_android_settings"

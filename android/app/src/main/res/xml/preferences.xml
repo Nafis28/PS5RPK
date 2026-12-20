@@ -10,14 +10,14 @@
             tools:summary="@string/preferences_registered_hosts_summary"
             app:summary=" "
             app:title="@string/preferences_registered_hosts_title"
-            app:fragment="com.metallic.chiaki.settings.SettingsRegisteredHostsFragment"
+            app:fragment="app.ps5rpk.client.settings.SettingsRegisteredHostsFragment"
             app:icon="@drawable/ic_console_simple"/>
 
         <Preference
             app:key="internet_play"
             app:title="@string/preferences_internet_play_title"
             app:summary="@string/preferences_internet_play_summary_off"
-            app:fragment="com.metallic.chiaki.settings.SettingsInternetPlayFragment"
+            app:fragment="app.ps5rpk.client.settings.SettingsInternetPlayFragment"
             app:icon="@drawable/ic_web" />
 
         <!-- Shown where Android can add the tile from the app -->
@@ -38,7 +38,7 @@
             app:key="controllers"
             app:title="@string/preferences_controllers_title"
             app:summary="@string/preferences_controllers_summary"
-            app:fragment="com.metallic.chiaki.settings.SettingsControllersFragment"
+            app:fragment="app.ps5rpk.client.settings.SettingsControllersFragment"
             app:icon="@drawable/ic_gamepad" />
 
         <SwitchPreference
@@ -102,7 +102,7 @@
             app:key="logs"
             app:summary="@string/preferences_logs_summary"
             app:title="@string/preferences_logs_title"
-            app:fragment="com.metallic.chiaki.settings.SettingsLogsFragment"
+            app:fragment="app.ps5rpk.client.settings.SettingsLogsFragment"
             app:icon="@drawable/ic_log"/>
     </PreferenceCategory>
 
@@ -145,22 +145,29 @@
             app:summary="%s"
             app:icon="@drawable/ic_codec"/>
 
-        <!-- Off by default: the shader's extra rendering pass adds delay -->
         <SwitchPreference
             app:key="@string/preferences_debanding_key"
             app:title="@string/preferences_debanding_title"
             app:summary="@string/preferences_debanding_summary"
-            app:defaultValue="false"
+            app:defaultValue="true"
             app:icon="@drawable/ic_resolution" />
 
-        <!-- Off by default: drawing through shaders adds delay, and it only helps on screens with more
-             pixels than the stream -->
         <SwitchPreference
             app:key="@string/preferences_upscaling_key"
             app:title="@string/preferences_upscaling_title"
             app:summary="@string/preferences_upscaling_summary"
-            app:defaultValue="false"
+            app:defaultValue="true"
             app:icon="@drawable/ic_super_resolution" />
+
+        <SeekBarPreference
+            app:key="preferences_sharpness_intensity"
+            app:title="@string/ultra_detail"
+            app:summary="@string/ultra_detail_summary"
+            app:dependency="@string/preferences_debanding_key"
+            app:defaultValue="55"
+            app:showSeekBarValue="true"
+            android:max="100"
+            app:seekBarIncrement="5" />
     </PreferenceCategory>
 
     <PreferenceCategory
@@ -195,12 +202,6 @@
             app:summary="@string/support_info"
             app:icon="@drawable/ic_favorite"
             app:isPreferenceVisible="false" />
-
-        <Preference
-            app:key="about_feedback"
-            app:title="@string/preferences_about_feedback_title"
-            app:summary="@string/preferences_about_feedback_summary"
-            app:icon="@drawable/ic_feedback" />
 
         <Preference
             app:key="about_source"

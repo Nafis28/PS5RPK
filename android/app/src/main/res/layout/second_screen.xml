@@ -24,7 +24,7 @@
             android:textAppearance="?attr/textAppearanceTitleMedium"
             android:textColor="#59FFFFFF" />
 
-        <com.metallic.chiaki.touchcontrols.TouchpadView
+        <app.ps5rpk.client.touchcontrols.TouchpadView
             android:id="@+id/touchpad"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

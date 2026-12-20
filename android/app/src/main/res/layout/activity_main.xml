@@ -6,8 +6,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/forest"
+        android:alpha="0.27"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
+
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appBarLayout"
+        android:background="@color/md_background"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:liftOnScroll="true"
@@ -26,8 +35,8 @@
                 android:orientation="horizontal">
 
                 <ImageView
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
                     android:src="@drawable/ic_logo"
                     android:importantForAccessibility="no" />
 
@@ -36,11 +45,35 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
                     android:text="@string/app_name"
+                    android:letterSpacing="0.06"
                     android:textAppearance="?attr/textAppearanceTitleLarge"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="?attr/colorPrimary"
                     android:textStyle="bold" />
             </LinearLayout>
         </com.google.android.material.appbar.MaterialToolbar>
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/forest_header"
+            app:layout_scrollFlags="scroll|enterAlways">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop"
+                android:src="@drawable/forest" />
+            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                android:background="@drawable/forest_shade" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical|left"
+                android:layout_marginLeft="22dp"
+                android:text="@string/ps5rpk_tagline"
+                android:textColor="#F4FFEB"
+                android:textStyle="bold"
+                android:lineSpacingExtra="1dp"
+                android:textSize="23sp" />
+        </FrameLayout>
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.recyclerview.widget.RecyclerView
@@ -56,18 +89,20 @@
 
     <LinearLayout
         android:id="@+id/emptyInfoLayout"
+        android:layout_marginHorizontal="18dp"
+        android:background="@drawable/forest_panel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="32dp">
+        android:padding="16dp">
 
         <ImageView
             android:id="@+id/emptyInfoImageView"
-            android:layout_width="88dp"
-            android:layout_height="88dp"
-            android:padding="20dp"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:padding="12dp"
             android:background="@drawable/empty_icon_background"
             android:src="@drawable/ic_discover_off"
             app:tint="?attr/colorPrimary"
@@ -123,6 +158,9 @@
 
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/floatingActionButton"
+        app:backgroundTint="@color/md_primary"
+        app:iconTint="@color/md_on_primary"
+        android:textColor="@color/md_on_primary"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"

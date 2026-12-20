@@ -5,8 +5,8 @@
 
 #define JNI_VERSION JNI_VERSION_1_6
 
-#define BASE_PACKAGE "com/metallic/chiaki/lib"
-#define JNI_FCN(name) Java_com_metallic_chiaki_lib_ChiakiNative_##name
+#define BASE_PACKAGE "app/ps5rpk/client/lib"
+#define JNI_FCN(name) Java_app_ps5rpk_client_lib_ChiakiNative_##name
 
 #define E (*env)
 
